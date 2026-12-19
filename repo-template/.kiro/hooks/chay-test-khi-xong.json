@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "chay-test-java-khi-agent-xong",
+      "description": "Khi agent báo xong, chạy unit test bằng Maven wrapper để agent không báo xong khi test còn đỏ. Bật cho repo Java. Trên Linux/macOS đổi lệnh thành ./mvnw -q test.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "mvnw.cmd -q test"
+      },
+      "timeout": 600,
+      "enabled": false
+    },
+    {
+      "name": "chay-test-angular-khi-agent-xong",
+      "description": "Khi agent báo xong, chạy unit test của repo Angular một lần (không ở chế độ watch). Bật cho repo Angular; sửa lệnh theo script test trong package.json của repo.",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "npm test -- --watch=false"
+      },
+      "timeout": 600,
+      "enabled": false
+    }
+  ]
+}
