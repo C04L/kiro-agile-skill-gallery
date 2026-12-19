@@ -8,8 +8,8 @@ Mọi chỉ số tách phần có AI và phần không có AI bằng dòng `AI-A
 
 | Giai đoạn | Một vòng là | Nguồn dữ liệu |
 |---|---|---|
-| Refinement | AI viết yêu cầu → BA/PO góp ý → AI sửa | Số lần sửa file yêu cầu trong git, số lượt góp ý trên Jira, ô ghi trong mẫu MR |
-| Design | AI thiết kế → tech lead góp ý → sửa | Số lần sửa design.md, ô ghi trong mẫu MR |
+| Refinement | AI viết yêu cầu → BA/PO góp ý → AI sửa | Số lần sửa file yêu cầu trong git, số lượt góp ý trên Jira, ghi chú trong merge request |
+| Design | AI thiết kế → tech lead góp ý → sửa | Số lần sửa design.md, ghi chú trong merge request |
 | Implementation | AI sửa code → build/test đỏ → sửa | Số lần pipeline GitLab chạy trên MR trước khi xanh; dòng `Stage ... round` trong hội thoại |
 | Review | Phát hiện → sửa → review lại | Số lượt review trên MR |
 | Testing | QA báo lỗi → sửa → test lại | Số lỗi QA gắn với ticket |
@@ -32,7 +32,7 @@ Số vòng được đo, không bị giới hạn. Mỗi lần phải làm lại
 | Kết quả | Lỗi lọt xuống UAT/production | Số lỗi gắn với item sau khi Done | Hệ thống quản lý lỗi |
 | Kết quả | Thời gian hoàn thành | Từ lúc item vào sprint tới Done | Jira |
 | Chi phí | Credit cho mỗi item | Credit của người làm trong thời gian làm item (ước tính, vì báo cáo Kiro tính theo người) | Báo cáo sử dụng của Kiro |
-| Học hỏi | Lý do làm lại | Phân bố theo 8 nhóm lý do trong mẫu MR | Mẫu MR |
+| Học hỏi | Lý do làm lại | Phân bố theo 8 nhóm lý do ghi trong merge request | Merge request |
 
 ## Ai thu, khi nào
 - Mỗi item khi Done: người làm chạy `do-chat-luong-ai`, dán scorecard vào MR.

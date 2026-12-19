@@ -41,11 +41,11 @@ Trước khi sửa một module, Kiro tìm bản tóm tắt trong `docs/knowledg
 - Build và test xanh; mỗi AC có ít nhất một test hoặc bước kiểm tra thủ công được ghi lại.
 - Đã chạy `review-doc-lap` trong phiên riêng, phát hiện chặn merge đã xử lý; có người duyệt MR.
 - Commit có code do AI viết kết thúc bằng `AI-Assisted: Kiro`.
-- MR ghi số vòng theo giai đoạn và lý do làm lại (mẫu MR trong `repo-template`).
+- MR ghi số vòng theo giai đoạn và lý do làm lại.
 - Không làm yếu test, không có secret hay dữ liệu thật.
 
 ## Đếm vòng
-Một vòng là một lần Kiro tạo hoặc sửa đầu ra, được kiểm tra, rồi phản hồi quay lại. Sau mỗi vòng Kiro ghi một dòng `Stage ... - round n`. Số vòng chính thức lấy từ git, GitLab và Jira, ghi vào mẫu MR cùng lý do làm lại; lý do lặp lại ở retrospective trở thành quy tắc steering mới, để item sau cần ít vòng hơn.
+Một vòng là một lần Kiro tạo hoặc sửa đầu ra, được kiểm tra, rồi phản hồi quay lại. Sau mỗi vòng Kiro ghi một dòng `Stage ... - round n`. Số vòng chính thức lấy từ git, GitLab và Jira, ghi vào merge request cùng lý do làm lại; lý do lặp lại ở retrospective trở thành quy tắc steering mới, để item sau cần ít vòng hơn.
 
 ## Truy vết
 Tên nhánh và commit có mã ticket (`feature/PRJ-123-...`, `PRJ-123: ...`) để nối commit, pipeline, số vòng và credit với đúng item. Cách đo chi tiết: [chi-so-chat-luong.md](chi-so-chat-luong.md).

@@ -12,7 +12,7 @@ Câu trả lời ngắn: phần lớn giữ được, nhưng theo cách khác. L
 | Design | Spec: `design.md` (kiến trúc, dữ liệu, API, xử lý lỗi). Prompt `#lead-phan-tich-anh-huong` để xem ảnh hưởng trước. | Tech lead |
 | Implement | Spec: `tasks.md`, agent làm từng task; người dùng chọn chạy từng task hay nhiều task. | Người dùng theo dõi từng task |
 | Review (agent review riêng) | Skill `/review-doc-lap` chạy trong **một phiên mới**, model Opus, không dùng chung phiên với người viết code. | Lead đọc danh sách phát hiện |
-| Test (Script node: build, test, lint) | Hook trigger `Stop` chạy test khi agent báo xong (mẫu trong `repo-template`). Pipeline GitLab giữ nguyên vai trò cổng cuối. | Tự động |
+| Test (Script node: build, test, lint) | Hook trigger `Stop` chạy test khi agent báo xong. Pipeline GitLab giữ nguyên vai trò cổng cuối. | Tự động |
 | Human gate | Bước duyệt giữa requirements, design và tasks của spec. | Người được chỉ định ở từng bước |
 | Accept | Người nghiệm thu theo tiêu chí chấp nhận trong `requirements.md`; skill `/test-case-tu-yeu-cau` sinh test case để nghiệm thu. | QA, BA |
 | Delivery (mở PR) | Người dùng tự commit (skill `/viet-commit` soạn message) và tự push, mở merge request. Policy chặn agent chạy `git push`. | Quy trình merge request hiện có |
