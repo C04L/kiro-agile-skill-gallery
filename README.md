@@ -7,7 +7,7 @@ Steering and skills for [Kiro](https://kiro.dev) that help a development team us
 ```
 files/steering/   8 steering files (always, auto, manual)
 files/skills/     12 skills
-docs/             plain-language guide (PDF), playbook, metrics, catalog, LoopForge mapping
+docs/             playbook, metrics, catalog, LoopForge mapping
 ```
 
 ## Install
