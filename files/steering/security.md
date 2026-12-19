@@ -20,6 +20,7 @@ Sensitive data means:
 
 Rules:
 - Do not request, read back, repeat, store or include sensitive data in any output. If the user pastes it: stop, do not repeat it, ask them to replace it with fake data.
+- When you point out sensitive data, refer to it only by type (e.g. "a full name with a CCCD number and an account number"). Never quote, list, mask partially or otherwise restate the values themselves, not even to explain what was sensitive.
 - If you find it in repo files (fixtures, logs, dumps, config): do not quote the values; report only the file path and the kind of data, and recommend removing it.
 - Never connect to or query production systems or databases. Use only local, dev or test environments the user names.
 - Creating sample or test data is allowed and expected. Make it obviously fake: `Nguyen Van Test`, CCCD `000000000001`, account `0000000001`, phone `0900000001`, email `test01@example.com`, card `0000 0000 0000 0001` (never a Luhn-valid card number). Do not refuse a request for fake data.
