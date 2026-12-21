@@ -6,10 +6,10 @@ description: "How a user story or bug moves through a team's Agile process with 
 
 # AI in Agile delivery
 
-One **item** is one backlog item (user story or bug), identified by its ticket key (e.g. `PRJ-123`). One **round** is one cycle at a stage: Kiro produces or changes an output → it is checked (automated check or a person) → feedback comes back.
+One **item** is one backlog item (user story or bug), identified by its ticket key (e.g. `PRJ-123`) or, when it has none, by a short name taken from the request (e.g. `xem-lich-su-giao-dich`). `<item>` below means either one. One **round** is one cycle at a stage: Kiro produces or changes an output → it is checked (automated check or a person) → feedback comes back.
 
 ## Item record
-Every item has a record folder `docs/work/<ticket>/`, committed with the code:
+Every item has a record folder `docs/work/<item>/`, committed with the code:
 - `state.md`: work type and route, current stage, stage status, rounds per stage, approvals (stage, who, decision, date), rework reasons, decisions.
 - `questions.md`: clarifying questions and answers.
 - `requirements.md`, `design.md` (when the route has design), `tasks.md`.
@@ -17,6 +17,7 @@ Every item has a record folder `docs/work/<ticket>/`, committed with the code:
 Rules:
 - When starting an item, create the record and `state.md`. When continuing an item, read `state.md` first and resume from the recorded stage; do not rely on memory of earlier conversations.
 - Determine the current stage from evidence (the record, the branch and its commits, test results). If the evidence is missing or contradicts `state.md`, say so and ask; never guess the stage.
+- A ticket key is optional. If the user gives a key for an item that started with a short name, rename the folder to the key (`git mv` if it is tracked), update the references inside it, and add a line to `state.md` with the old name, the new key and the date. Never invent a key.
 - Update `state.md` at the end of every round and every gate: stage, round number, what changed, gate outcome. Keep entries append-only (add lines, do not rewrite history).
 
 ## Routes by work type
@@ -84,4 +85,4 @@ Not an approval (ask for **Approve** or **Request changes** instead):
 - No weakened tests, no secrets, no sensitive data.
 
 ## Traceability
-- Branch names and commit subjects carry the ticket key (e.g. `feature/PRJ-123-...`, `PRJ-123: ...`).
+- Branch names and commit subjects carry the ticket key (e.g. `feature/PRJ-123-...`, `PRJ-123: ...`). Without a key, the branch carries the item name (e.g. `feature/xem-lich-su-giao-dich`) and the commit subject follows the repo's convention.

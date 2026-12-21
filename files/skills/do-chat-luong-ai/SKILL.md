@@ -15,9 +15,9 @@ Read-only. Never change the working tree (no checkout, stash, reset, edits or co
 - Optional: the requirements file with numbered acceptance criteria; review findings and QA defects (pasted); rounds and rework reasons recorded in the merge request.
 
 ## Measure
-1. **Commits**: `git log <base>..<branch>`: number of commits; commits ending with `AI-Assisted: Kiro`; ticket key present in branch and commit subjects.
+1. **Commits**: `git log <base>..<branch>`: number of commits; commits ending with `AI-Assisted: Kiro`; ticket key present in branch and commit subjects (if the item has one).
 2. **AI share**: lines added and removed in AI-marked commits vs other commits (`git log --numstat`). State that the trailer marks commits, not individual lines.
-3. **Rounds per stage**: from what is available, in this order: `docs/work/<ticket>/state.md` and its git history (`git log -p -- docs/work/<ticket>/state.md`); approvals recorded there (who, when); rounds recorded in the merge request; `Stage ... - round n` lines from the conversation; proxies from git (fix commits after the first implementation commit, commits after review started); count failed build or test runs before green when they are visible. Label proxies as proxies; agent self-counts can be wrong, prefer git and CI.
+3. **Rounds per stage**: from what is available, in this order: `docs/work/<item>/state.md` and its git history (`git log -p -- docs/work/<item>/state.md`); approvals recorded there (who, when); rounds recorded in the merge request; `Stage ... - round n` lines from the conversation; proxies from git (fix commits after the first implementation commit, commits after review started); count failed build or test runs before green when they are visible. Label proxies as proxies; agent self-counts can be wrong, prefer git and CI.
 4. **Tests**: test files added or changed; ratio of test lines to production lines changed.
    - First run `git branch --show-current`. Run the tests only if the current branch is the branch being measured; otherwise write "Tests: not run - branch not checked out" and do not run them.
    - Report only what the test output shows (counts, names of failed tests). Never list test names or per-test results you did not see in the output, and never attribute results from another branch to this one.

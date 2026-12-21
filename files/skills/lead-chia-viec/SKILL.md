@@ -24,7 +24,7 @@ metadata:
 7. For each task, say whether Kiro can do most of it or a person should lead, and why (e.g. unclear business rule, production change, security, cross-team contract).
 
 ## Where to write
-If the item has a ticket key, read `docs/work/<ticket>/requirements.md` (and `design.md` if present) and write the plan to `docs/work/<ticket>/tasks.md`. Then present the planning approval gate and stop.
+If the work belongs to an item (it has a ticket key or a record in `docs/work/`), read `docs/work/<item>/requirements.md` (and `design.md` if present) and write the plan to `docs/work/<item>/tasks.md`. Then present the planning approval gate and stop.
 
 ## Output
 A table: Task | Size | Files likely touched | Acceptance criteria (AC ids) | Verification | Depends on | Parallel with | Risk | Kiro or person, and why.

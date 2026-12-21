@@ -12,7 +12,7 @@ Run in a **new chat session**, not the one that wrote the code. If this session 
 
 ## 1. Scope
 - Default: uncommitted changes (`git diff`, `git diff --staged`). Or a branch: `git diff <base>...HEAD`.
-- Read the requirement or spec if there is one (`docs/work/<ticket>/requirements.md`, `design.md`, `state.md`). If none, say the review cannot judge requirement fit.
+- Read the requirement or spec if there is one (`docs/work/<item>/requirements.md`, `design.md`, `state.md`). If none, say the review cannot judge requirement fit.
 - Read `git log` for the range: commits with `AI-Assisted: Kiro` mark AI-written code; review those parts line by line.
 - If the diff is over ~400 changed lines (excluding generated files), say so, suggest splitting, and state which parts you reviewed in depth.
 

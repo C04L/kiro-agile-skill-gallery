@@ -33,7 +33,7 @@ The ticket or request text, pasted by the user (real data removed). If the user 
 This is the refinement stage. Each revision after BA or PO feedback is one round. End each round with `Stage refinement - round <n> - <what changed> - <what remains>`.
 
 ## Where to write
-If the item has a ticket key, read `docs/work/<ticket>/questions.md` for the answers (do not proceed past blocking questions without an answer) and write the document to `docs/work/<ticket>/requirements.md`. Then present the refinement approval gate and stop.
+If the work belongs to an item (it has a ticket key or a record in `docs/work/`), read `docs/work/<item>/questions.md` for the answers (do not proceed past blocking questions without an answer) and write the document to `docs/work/<item>/requirements.md`. Then present the refinement approval gate and stop.
 
 ## Output
 A Markdown document with the sections above. Keep the EARS keywords (WHEN, WHILE, IF, THEN, WHERE, THE SYSTEM SHALL) in English; write the rest in the user's language. If the user wants to continue with a spec, suggest opening a Spec session and using this document as input for requirements.md.

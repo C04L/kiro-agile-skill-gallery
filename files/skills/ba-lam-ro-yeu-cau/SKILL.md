@@ -26,7 +26,7 @@ Use this to find gaps. To write the requirements document itself, use `yeu-cau-t
 Do not assume answers silently and do not write user stories or acceptance criteria.
 
 ## Where to write
-If the item has a ticket key, write the questions to `docs/work/<ticket>/questions.md` (create the record if needed) in this format, then show them:
+If the work belongs to an item (it has a ticket key or a record in `docs/work/`), write the questions to `docs/work/<item>/questions.md` (create the record if needed) in this format, then show them:
 
 ```
 ## Q1. [PO/BA] <short title> - Blocking
